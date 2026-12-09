@@ -46,5 +46,6 @@
       "strings": false
     },
     "editor.inlineSuggest.enabled": false
-  }
+  },
+  "cursorpyright.analysis.autoImportCompletions": false
 }
